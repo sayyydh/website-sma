@@ -68,3 +68,10 @@ Buka `index.html` langsung di browser, atau letakkan folder ini di direktori web
 - `style.css` — gaya dan layout responsif.
 - `main.js` — konfirmasi formulir demo.
 - `assets/logo.svg` — logo ilustratif untuk proyek.
+
+tampilah web akhir :
+<img width="2878" height="1474" alt="image" src="https://github.com/user-attachments/assets/803df0a5-3382-4504-8f1a-1401d32100c2" />
+<img width="996" height="832" alt="image" src="https://github.com/user-attachments/assets/adebd415-2758-48a7-8c7c-6d69da61d25d" />
+<img width="594" height="856" alt="image" src="https://github.com/user-attachments/assets/70907cef-6839-46b9-a446-0b1dd0f52ea6" />
+<img width="602" height="708" alt="image" src="https://github.com/user-attachments/assets/d04d355e-72bc-4384-b065-75a07b16ffdf" />
+
